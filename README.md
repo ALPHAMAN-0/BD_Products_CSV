@@ -62,6 +62,24 @@ Pictures that the stores served as JPG, PNG or GIF were converted to WebP at qua
 - Medicine names are usually just the brand name, such as `Moxin`, without the strength or form. The same name can appear several times, once for each strength, with different prices and pictures.
 - Products listed at price 0 (not for sale) are left out.
 
+## Getting started
+
+There is nothing to build. You need Git, and Python 3 if you want to run the examples below.
+
+```bash
+git clone https://github.com/ALPHAMAN-0/BD_Products_CSV.git
+cd BD_Products_CSV
+pip install pandas pillow
+```
+
+The picture folders are large. To download only one store:
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ALPHAMAN-0/BD_Products_CSV.git
+cd BD_Products_CSV
+git sparse-checkout set chaldal-all
+```
+
 ## Using the data
 
 Python with pandas:
@@ -104,3 +122,7 @@ git push
 ## Terms of use
 
 The product names, prices and pictures belong to each store, and the pictures may also be copyrighted by the brands. Chaldal's Terms of Use (section 6) and Shwapno's Terms & Conditions (sections 11.5, 11.6 and 14.1) don't allow scraping or copying their content without permission. This data is shared for personal and research use only. Don't resell it.
+
+## License
+
+There is no open licence. The store content belongs to the stores and brands, as described under Terms of use. See [`LICENSE`](LICENSE).
